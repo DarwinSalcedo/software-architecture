@@ -147,23 +147,3 @@ app/src/test/java/com/software/architecture/
 ```bash
 ./gradlew installDebug
 ```
-
----
-
-## 📋 Información del Commit
-
-**Rama sugerida:**
-```bash
-git checkout -b feature/solid-lsp-correct-inheritance
-```
-
-**Mensaje del commit:**
-```bash
-git commit -m "refactor: fix inheritance violations in UI components to comply with LSP
-
-- Created ProductDisplay interface
-- Implemented 3 product card variants (Clickable, ReadOnly, Editable)
-- Demonstrated safe substitution with composition over inheritance
-- Added 6 substitution tests (all passing)
-- Built ProductListScreen demonstrating LSP
-- Documented LSP implementation"
