@@ -1256,4 +1256,6 @@
     </option>
     <option name="selectedCloudProject" value="test-8b3e4fc9" />
   </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK" />
 </project>
