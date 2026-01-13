@@ -6,9 +6,7 @@ plugins {
 
 android {
     namespace = "com.software.architecture"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.software.architecture"
